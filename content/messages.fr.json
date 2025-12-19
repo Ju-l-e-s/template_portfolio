@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "title": "Votre nom - Votre role",
+    "description": "Courte description pour le SEO et les partages."
+  },
+  "nav": {
+    "intro": "Intro",
+    "story": "A propos",
+    "services": "Services",
+    "projects": "Projets",
+    "contact": "Contact",
+    "cta": "Me contacter"
+  },
+  "hero": {
+    "title": "Votre\nGrand\nTitre",
+    "subtitle": "Une ou deux phrases sur votre metier et votre impact.",
+    "role": "Votre role",
+    "cta_projects": "Voir les projets",
+    "cta_contact": "Me contacter",
+    "terminal_hint": "Essayez de taper",
+    "terminal": {
+      "line1": "STACK: ...",
+      "line2": "DELIVERY: ...",
+      "line3": "BACKEND: ...",
+      "help": "Tape 'help' pour voir les commandes."
+    }
+  },
+  "about": {
+    "label": "A propos",
+    "title": "Votre histoire",
+    "hook": "Accroche courte sur votre focus.",
+    "description": "Paragraphe plus long sur votre travail et votre facon de faire.",
+    "cards": {
+      "focus": {
+        "title": "Focus",
+        "desc": "Vos axes principaux."
+      },
+      "deliverable": {
+        "title": "Livrable",
+        "desc": "Ce que vous livrez a vos clients ou equipes."
+      },
+      "method": {
+        "title": "Methode",
+        "desc": "Comment vous travaillez et collaborez."
+      }
+    }
+  },
+  "services": {
+    "id": "02.",
+    "label": "Services",
+    "subtitle": "Ce que je fais",
+    "description": "Paragraphe court sur votre offre et votre expertise.",
+    "list": {
+      "cicd": {
+        "tech": "Pipelines, deploy",
+        "title": "CI/CD"
+      },
+      "iac": {
+        "tech": "Infra, cloud",
+        "title": "Infrastructure"
+      },
+      "backend": {
+        "tech": "API, services",
+        "title": "Backend"
+      },
+      "dx": {
+        "tech": "Outils, previews",
+        "title": "DX & Tooling"
+      },
+      "security": {
+        "tech": "Scans, secrets",
+        "title": "Securite"
+      },
+      "observability": {
+        "tech": "Logs, metrics",
+        "title": "Observabilite"
+      }
+    }
+  },
+  "projects": {
+    "label": "Portfolio",
+    "title": "Projets",
+    "swipe_hint": "Swipe",
+    "view_all": "Voir tous les projets",
+    "list": {
+      "crm": {
+        "tag": "Tag",
+        "title": "Projet Un",
+        "description": "Description courte du projet et de son impact."
+      },
+      "secure_url": {
+        "tag": "Tag",
+        "title": "Projet Deux",
+        "description": "Description courte du projet et de son impact."
+      },
+      "social": {
+        "tag": "Tag",
+        "title": "Projet Trois",
+        "description": "Description courte du projet et de son impact."
+      },
+      "scraping": {
+        "tag": "Tag",
+        "title": "Projet Quatre",
+        "description": "Description courte du projet et de son impact."
+      }
+    }
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "On discute",
+    "description": "Phrase courte pour inviter a contacter.",
+    "email": {
+      "title": "M'ecrire",
+      "desc": "Reponse rapide"
+    },
+    "linkedin": {
+      "title": "LinkedIn",
+      "desc": "Profil"
+    },
+    "github": {
+      "title": "GitHub",
+      "desc": "Code"
+    },
+    "footer": "(c) 2026 Votre nom - Votre role"
+  }
+}

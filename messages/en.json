@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "title": "Anonymous Profile",
+    "description": "Neutral description for SEO and social cards."
+  },
+  "nav": {
+    "intro": "Intro",
+    "story": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "contact": "Contact",
+    "cta": "Contact"
+  },
+  "hero": {
+    "title": "Your\nBold\nHeadline",
+    "subtitle": "One or two sentences that stay intentionally generic.",
+    "role": "Role",
+    "cta_projects": "See projects",
+    "cta_contact": "Contact me",
+    "terminal_hint": "Try typing",
+    "terminal": {
+      "line1": "STACK: ...",
+      "line2": "DELIVERY: ...",
+      "line3": "BACKEND: ...",
+      "help": "Type 'help' to see commands."
+    }
+  },
+  "about": {
+    "label": "About",
+    "title": "Placeholder story",
+    "hook": "Short hook sentence with no personal details.",
+    "description": "Longer paragraph that remains generic and non-identifying.",
+    "cards": {
+      "focus": {
+        "title": "Focus",
+        "desc": "Your main focus areas."
+      },
+      "deliverable": {
+        "title": "Deliverable",
+        "desc": "What you deliver to clients or teams."
+      },
+      "method": {
+        "title": "Method",
+        "desc": "How you work and collaborate."
+      }
+    }
+  },
+  "services": {
+    "id": "--",
+    "label": "Services",
+    "subtitle": "Generic services",
+    "description": "Neutral paragraph with no identifying details.",
+    "list": {
+      "cicd": {
+        "tech": "Short service description",
+        "title": "Service 01"
+      },
+      "iac": {
+        "tech": "Short service description",
+        "title": "Service 02"
+      },
+      "backend": {
+        "tech": "Short service description",
+        "title": "Service 03"
+      },
+      "dx": {
+        "tech": "Short service description",
+        "title": "Service 04"
+      },
+      "security": {
+        "tech": "Short service description",
+        "title": "Service 05"
+      },
+      "observability": {
+        "tech": "Short service description",
+        "title": "Service 06"
+      }
+    }
+  },
+  "projects": {
+    "label": "Portfolio",
+    "title": "Projects",
+    "swipe_hint": "Swipe",
+    "view_all": "View all projects",
+    "list": {
+      "crm": {
+        "tag": "Tag",
+        "title": "Project One",
+        "description": "Short description of the project and its impact."
+      },
+      "secure_url": {
+        "tag": "Tag",
+        "title": "Project Two",
+        "description": "Short description of the project and its impact."
+      },
+      "social": {
+        "tag": "Tag",
+        "title": "Project Three",
+        "description": "Short description of the project and its impact."
+      },
+      "scraping": {
+        "tag": "Tag",
+        "title": "Project Four",
+        "description": "Short description of the project and its impact."
+      }
+    }
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Lets talk",
+    "description": "Short sentence that invites people to reach out.",
+    "email": {
+      "title": "Email me",
+      "desc": "Fast reply"
+    },
+    "linkedin": {
+      "title": "LinkedIn",
+      "desc": "Profile"
+    },
+    "github": {
+      "title": "GitHub",
+      "desc": "Code"
+    },
+    "footer": "(c) 2026 Anonymous - Role"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "title": "Profil anonyme",
+    "description": "Description neutre pour le SEO et les partages."
+  },
+  "nav": {
+    "intro": "Intro",
+    "story": "A propos",
+    "services": "Services",
+    "projects": "Projets",
+    "contact": "Contact",
+    "cta": "Me contacter"
+  },
+  "hero": {
+    "title": "Votre\nGrand\nTitre",
+    "subtitle": "Une ou deux phrases volontairement generiques.",
+    "role": "Role",
+    "cta_projects": "Voir les projets",
+    "cta_contact": "Me contacter",
+    "terminal_hint": "Essayez de taper",
+    "terminal": {
+      "line1": "STACK: ...",
+      "line2": "DELIVERY: ...",
+      "line3": "BACKEND: ...",
+      "help": "Tape 'help' pour voir les commandes."
+    }
+  },
+  "about": {
+    "label": "A propos",
+    "title": "Histoire generique",
+    "hook": "Accroche courte sans details personnels.",
+    "description": "Paragraphe plus long qui reste volontairement neutre.",
+    "cards": {
+      "focus": {
+        "title": "Focus",
+        "desc": "Vos axes principaux."
+      },
+      "deliverable": {
+        "title": "Livrable",
+        "desc": "Ce que vous livrez a vos clients ou equipes."
+      },
+      "method": {
+        "title": "Methode",
+        "desc": "Comment vous travaillez et collaborez."
+      }
+    }
+  },
+  "services": {
+    "id": "--",
+    "label": "Services",
+    "subtitle": "Services generiques",
+    "description": "Paragraphe neutre, sans details specifiques.",
+    "list": {
+      "cicd": {
+        "tech": "Description courte du service",
+        "title": "Service 01"
+      },
+      "iac": {
+        "tech": "Description courte du service",
+        "title": "Service 02"
+      },
+      "backend": {
+        "tech": "Description courte du service",
+        "title": "Service 03"
+      },
+      "dx": {
+        "tech": "Description courte du service",
+        "title": "Service 04"
+      },
+      "security": {
+        "tech": "Description courte du service",
+        "title": "Service 05"
+      },
+      "observability": {
+        "tech": "Description courte du service",
+        "title": "Service 06"
+      }
+    }
+  },
+  "projects": {
+    "label": "Portfolio",
+    "title": "Projets",
+    "swipe_hint": "Swipe",
+    "view_all": "Voir tous les projets",
+    "list": {
+      "crm": {
+        "tag": "Tag",
+        "title": "Projet Un",
+        "description": "Description courte du projet et de son impact."
+      },
+      "secure_url": {
+        "tag": "Tag",
+        "title": "Projet Deux",
+        "description": "Description courte du projet et de son impact."
+      },
+      "social": {
+        "tag": "Tag",
+        "title": "Projet Trois",
+        "description": "Description courte du projet et de son impact."
+      },
+      "scraping": {
+        "tag": "Tag",
+        "title": "Projet Quatre",
+        "description": "Description courte du projet et de son impact."
+      }
+    }
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "On discute",
+    "description": "Phrase courte pour inviter a contacter.",
+    "email": {
+      "title": "M'ecrire",
+      "desc": "Reponse rapide"
+    },
+    "linkedin": {
+      "title": "LinkedIn",
+      "desc": "Profil"
+    },
+    "github": {
+      "title": "GitHub",
+      "desc": "Code"
+    },
+    "footer": "(c) 2026 Profil anonyme - Role"
+  }
+}
